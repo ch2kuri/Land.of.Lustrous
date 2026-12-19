@@ -1,0 +1,1401 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+    text-decoration: none;
+    color: #000000;
+}
+
+a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2vw;
+}
+
+ul {
+    list-style: none;
+    margin-top: 20px;
+    padding-left: 3.5vw;
+    height: 800px;
+    width: 40vw;
+    border: 1px solid #000000 ;
+    justify-content: center;
+    container-type: inline-size;
+}
+ul:nth-child(1) {
+    margin-top: 30px;
+}
+ul:nth-child(2) {
+    margin-top: 30px;
+}
+ul:nth-child(odd) {
+    margin-left: 12vw;
+}
+ul:nth-child(even) {
+    margin-right: 12vw;
+}
+
+.십삼 {
+    margin-bottom: 30px;
+    background:linear-gradient(to top, #ffffff 25%, #000000 25%);
+}
+
+li {
+    font-family: serif;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    position: absolute;
+}
+
+.포스 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 420px;
+    letter-spacing: -3px;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 460px;
+    background-color: #dddddd;
+}
+.신샤 {
+    margin-top: 525px;
+    margin-left: 5cqw;
+    padding-top: 13px;
+    padding-left: 20cqw;
+    letter-spacing: 15px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 105px;
+    writing-mode: vertical-lr;
+}
+.다이아 {
+    margin-top: 420px;
+    margin-left: 67.5cqw;
+    letter-spacing: 10px;
+    z-index: 10;
+    writing-mode: vertical-lr;
+}
+.코클레아 {
+    margin-top: 570px;
+    margin-left: 5cqw;
+    padding-left: 20cqw;
+    padding-top: 10px;
+    letter-spacing: 3px;
+    z-index: 10;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 175px;
+    color: #ffffff;
+    font-size: 36px;
+    background-color: #000000;
+    writing-mode: vertical-lr;
+}
+.메타 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 75px;
+    padding-left: 10cqw;
+    letter-spacing: 15px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 500px;
+    color: #ffffff;
+    font-size: 24px;
+    background:linear-gradient(to top left, #ffffff, #ffffff, #a5a5a5, #3f3f3f, #000000);
+}
+.엑스 {
+    margin-top: 640px;
+    margin-left: 5cqw;
+    padding-top: 50px;
+    padding-left: 17.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 105px;
+}
+
+.웬트리{
+    margin-top: 410px;
+    margin-left: 5cqw;
+    padding-top: 220px;
+    padding-left: 20cqw;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 335px;
+    background:linear-gradient(20deg, #a5a5a5, #a5a5a5, #dddddd);
+    color: #ffffff;
+    font-style: italic;
+}
+.바다 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    padding-left: 45cqw;
+    letter-spacing: 70px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 335px;
+    color: #ffffff;
+    background:linear-gradient(20deg, #a5a5a5, #dddddd, #dddddd, #ffffff);
+    z-index: 1;    
+}
+.혼살뼈 {
+    margin-top: 360px;
+    margin-left: 17.5cqw;
+    padding-top: 220px;
+    padding-left: 20cqw;
+    letter-spacing: 5px;
+    transform: rotate(20deg);
+    color: #ffffff;
+    z-index: 2;
+}
+.귀환 {
+    margin-top: 365px;
+    margin-left: 61.25cqw;
+    padding-left: 2.5cqw;
+    padding-top: 160px;
+    letter-spacing: 50px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    color: #a5a5a5;
+    width: 23.75cqw;
+    height: 380px;
+    writing-mode: vertical-lr;
+}
+.새로운다리 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 220px;
+    padding-right: 32.5cqw;
+    line-height: 3;
+    font-size: 18px;
+    text-align: right;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 290px;
+    writing-mode: vertical-rl;
+}
+.옐로 {
+    margin-top: 365px;
+    margin-left: 40cqw;
+    padding-top: 220px;
+    letter-spacing: 10px;
+    line-height: 2.5;
+    font-size: 15px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 20cqw;
+    height: 380px;   
+}
+.쌍정 {
+    margin-top: 365px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    padding-right: 8.75cqw;
+    font-size: 50px;
+    letter-spacing: 80px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 33.75cqw;
+    height: 380px;
+    writing-mode: vertical-rl;
+}
+
+.첫출전 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 100px;
+    padding-left: 20cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 200px;
+    color: #dddddd;
+    font-size: 24px;
+    background-color: #000000;
+}
+.동면 {
+    margin-top: 305px;
+    margin-left: 5cqw;
+    padding-top: 80px;
+    padding-left: 20cqw;
+    letter-spacing: 47.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 100px;
+    background-color: #a5a5a5;
+}
+.유빙 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 150px;
+    padding-left: 15cqw;
+    letter-spacing: 15px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 240px;
+    color: #ffffff;
+    background:linear-gradient(to left, #a5a5a5, #3f3f3f, #000000);
+}
+.서의해변 {
+    margin-top: 415px;
+    margin-left: 5cqw;
+    padding-top: 60px;
+    line-height: 1.4;
+    letter-spacing: -8px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 180px;
+    background-color: #ffffff;
+    font-size: 40px;
+    font-weight: bold;
+}
+.앤탁 {
+    margin-top: 270px;
+    margin-left: 5cqw;
+    padding-top: 100px;
+    padding-left: 45cqw;
+    letter-spacing: 16px;
+    line-height: 2;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 260px;
+    color: #a5a5a5;
+}
+.손 {
+    margin-top: 545px;
+    margin-left: 5cqw;
+    padding-top: 100px;
+    padding-left: 7.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 200px;
+    color: #dddddd;
+    font-size: 24px;
+    background-color: #000000;
+}
+.겨울의끝 {
+    margin-top: 605px;
+    margin-left: 5cqw;
+    padding-top: 30px;
+    padding-right: 25cqw;
+    line-height: 1.4;
+    letter-spacing: 16px;
+    text-align: right;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 140px;
+    color: #dddddd;
+    background-color: #000000;
+    writing-mode: vertical-rl;
+}
+
+.봄 {
+    margin-top: 55px;
+    margin-left: 31.25cqw;
+    padding-top: 120px;
+    padding-left: 35cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 53.75cqw;
+    height: 200px;
+    font-size: 24px;
+}
+.변모 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 118px;
+    padding-right: 1.25cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 25cqw;
+    height: 200px;
+    color: #a5a5a5;
+    writing-mode: vertical-rl;
+}
+.판단 {
+    margin-top: 270px;
+    margin-left: 5cqw;
+    padding-top: 205px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 230px;
+    color: #ffffff;
+    background:linear-gradient(to top, #a5a5a5, #dddddd, #ffffff);
+}
+.철수 {
+    margin-top: 515px;
+    margin-left: 5cqw;
+    padding-top: 50px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 115px;
+    color: #ffffff;
+    font-size: 30px;
+    background-color: #a5a5a5;
+}
+.분기 {
+    margin-top: 645px;
+    margin-left: 5cqw;
+    padding-top: 42px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 100px;
+    color: #ffffff;
+    font-size: 28px;
+    background-color: #a5a5a5;
+    text-shadow:  -3px 0 #a5a5a5, 3px 0 #a5a5a5, -8px 0 #dddddd, 8px 0 #dddddd;
+}
+.울음소리 {
+    margin-top: 490px;
+    margin-left: 5cqw;
+    padding-top: 180px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 40cqw;
+    height: 255px;
+    color: #ffffff;
+    background-color: #000000;
+}
+.비밀 {
+    margin-top: 490px;
+    margin-left: 46.25cqw;
+    padding-top: 180px;
+    padding-left: 20cqw;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 38.75cqw;
+    height: 255px;
+    color: #a5a5a5;
+}
+.시로 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 280px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 420px;
+    color: #a5a5a5;
+}
+
+.파파라차 {
+    margin-top: 420px;
+    margin-left: 57.5cqw;
+    padding-top: 28px;
+    padding-right: 11cqw;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 30px;
+    border: 1px solid #000000 ;
+    width: 27.5cqw;
+    height: 325px;
+    color: #dddddd;
+    font-size: 24px;
+    background-color: #000000;
+    writing-mode: vertical-rl;
+}
+.가짜흑점 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 60px;
+    letter-spacing: -15px;
+    line-height: 0.75;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 400px;
+    font-size: 90px;
+    background:linear-gradient(to top, #ffffff, #ffffff, #dddddd, #a5a5a5);
+}
+.신선한 {
+    margin-top: 465px;
+    margin-left: 45.5cqw;
+    padding-top: 100px;
+    padding-left: 7.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 39.5cqw;
+    height: 140px;
+    color: #ffffff;
+    background-color: #000000;
+}
+.불안 {
+    margin-top: 420px;
+    margin-left: 31.25cqw;
+    padding-top: 140px;
+    padding-right: 11cqw;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 140px;
+    border: 1px solid #000000 ;
+    width: 25cqw;
+    height: 325px;
+    color: #a5a5a5;
+    font-size: 24px;
+    background-color: #000000;
+    writing-mode: vertical-rl;
+}
+.거리 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 200px;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 350px;
+    color: #ffffff;
+    background-color: #000000;
+}
+.반전 {
+    margin-top: 420px;
+    margin-left: 5cqw;
+    padding-top: 140px;
+    padding-right: 11cqw;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 30px;
+    border: 1px solid #000000 ;
+    width: 25cqw;
+    height: 325px;
+    color: #dddddd;
+    font-size: 24px;
+    background-color: #000000;
+    writing-mode: vertical-rl;
+    font-style: italic;
+}
+.두사람 {
+    margin-top: 465px;
+    margin-left: 5cqw;
+    padding-top: 65px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 39.5cqw;
+    height: 140px;
+    color: #ffffff;
+    background-color: #000000;
+}
+.새로운임무 {
+    margin-top: 615px;
+    margin-left: 5cqw;
+    padding-top: 70px;
+    padding-left: 7.5cqw;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 130px;
+    color: #3f3f3f;
+    font-size: 20px;
+}
+
+.대신해서 {
+    margin-top: 555px;
+    margin-left: 5cqw;
+    padding-top: 80px;
+    padding-left: 7.5cqw;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    letter-spacing: 7.5cqw;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    font-size: 36px;
+    height: 190px;
+    background-color: #dddddd;
+}
+.고스트 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 180px;
+    line-height: 1.5;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 35cqw;
+    height: 260px;
+}
+.자계 {
+    margin-top: 330px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 10px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 180px;
+    font-size: 14px;
+    background: linear-gradient(to right, #3f3f3f 40%, #ffffff 40%);
+}
+.이름{
+    margin-top: 55px;
+    margin-left: 41.25cqw;
+    padding-top: 120px;
+    padding-left: 20cqw;
+    line-height: 1.5;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 35cqw;
+    height: 260px;
+    color: #3f3f3f;
+    background:linear-gradient(70deg, #ffffff, #dddddd, #838383);   
+}
+.풍경 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 140px;
+    padding-left: 25cqw;
+    letter-spacing: -10cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 490px;
+    font-size: 8vw;
+    color: #dddddd;
+    background:linear-gradient(to top, #dddddd, #a5a5a5, #838383, #545454);   
+    text-shadow:  0cqw 5vw #000000, 0cqw -5vw #000000, -17.5cqw 2vw #000000, 17.5cqw 2vw #000000; 
+}
+.파열 {
+    margin-top: 525px;
+    margin-left: 56.25cqw;
+    padding-top: 55px;
+    letter-spacing: 20cqw;
+    border: 1px solid #000000 ;
+    width: 28.75cqw;
+    height: 90px;
+    color: #838383;
+    font-size: 18px;
+}
+.반상 {
+    margin-top: 525px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    padding-left: 16.25cqw;
+    letter-spacing: 50px;
+    border: 1px solid #000000 ;
+    width: 50cqw;
+    height: 220px;
+    font-size: 24px;
+}
+.지름길 {
+    margin-top: 625px;
+    margin-left: 56.25cqw;
+    padding-top: 55px;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 28.75cqw;
+    height: 120px;
+    font-size: 15px;
+}
+
+.긴겨울 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 200px;
+    padding-left: 7.5cqw;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 225px;
+    color: #a5a5a5;
+    background-color: #000000;
+}
+.라피스 {
+    margin-top: 575px;
+    margin-left: 5cqw;
+    padding-top: 90px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 170px;
+    font-size: 28px;
+}
+.백이년 {
+    margin-top: 295px;
+    margin-left: 5cqw;
+    padding-top: 160px;
+    padding-left: 8.75cqw;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 210px;
+    color: #a5a5a5;
+    background:linear-gradient(70deg, #a5a5a5, #000000, #000000);   
+}
+.옛이야기 {
+    margin-top: 55px;
+    margin-left: 46.25cqw;
+    padding-top: 230px;
+    text-align: center;
+    justify-content: center;
+    line-height: 0.9;
+    font-size: 18px;
+    border: 1px solid #000000 ;
+    color: #a5a5a5;
+    width: 38.75cqw;
+    height: 270px;
+}
+.더듬다 {
+    margin-top: 520px;
+    margin-left: 5cqw;
+    padding-top: 30px;
+    padding-left: 2.5cqw;
+    text-align: center;
+    letter-spacing: 21px;
+    border: 1px solid #000000;
+    width: 80cqw;
+    height: 225px;
+    color: #ffffff;
+    font-size: 40px;
+    background:linear-gradient(80deg, #a5a5a5, #000000);   
+    writing-mode: vertical-lr;
+}
+.박사 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 80px;
+    padding-left: 7.5cqw;
+    letter-spacing: 16px;
+    font-size: 18px;
+    border: 1px solid #000000 ;
+    color: #dddddd;
+    width: 19.5cqw;
+    height: 270px;
+    background-color: #000000;
+    writing-mode: vertical-lr;
+}
+.전설 {
+    margin-top: 335px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 230px;
+    font-size: 25px;
+    color: #a5a5a5;
+    background: linear-gradient(to top, #ffffff 35%, #000000 35%);
+}
+.여로 {
+    margin-top: 55px;
+    margin-left: 25.5cqw;
+    padding-top: 130px;
+    padding-left: 7.5cqw;
+    letter-spacing: 75px;
+    font-size: 18px;
+    border: 1px solid #000000 ;
+    color: #dddddd;
+    width: 19.5cqw;
+    height: 270px;
+    background-color: #000000;
+    writing-mode: vertical-lr;
+}
+.달세계 {
+    margin-top: 650px;
+    margin-left: 35cqw;
+    padding-top: 20px;
+    letter-spacing: 1.25cqw;
+    justify-content: center;
+    padding-left: 2.5cqw;
+    border: 1px solid #000000 ;
+    width: 50cqw;
+    height: 95px;
+    font-size: 74px;
+    color: #ffffff;
+    background-color: #000000;
+}
+.기도기계 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 330px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    color: #a5a5a5;
+    width: 80cqw;
+    height: 360px;
+    font-size: 20px;
+}
+.저주 {
+    margin-top: 495px;
+    margin-left: 35cqw;
+    padding-top: 100px;
+    padding-left: 5cqw;
+    letter-spacing: 25px;
+    border: 1px solid #000000 ;
+    width: 50cqw;
+    height: 145px;
+    font-size: 24px;
+    color: #ffffff;
+    background-color: #000000;
+}
+.합성진주 {
+    margin-top: 590px;
+    margin-left: 28cqw;
+    padding-top: 75px;
+    padding-left: 2.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 17cqw;
+    height: 160px;
+    font-size: 24px;
+}
+.기로 {
+    margin-top: 495px;
+    margin-left: 5cqw;
+    padding-top: 70px;
+    padding-left: 15cqw;
+    letter-spacing: 20px;
+    border: 1px solid #000000 ;
+    width: 28.75cqw;
+    height: 250px;
+    font-size: 24px;
+    color: #ffffff;
+    writing-mode: vertical-lr;
+    background: linear-gradient(to top, #ffffff 30%, #000000 30%);
+}
+.희망 {
+    margin-top: 590px;
+    margin-left: 5cqw;
+    padding-top: 85px;
+    padding-left: 2.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 21.75cqw;
+    height: 160px;
+    font-size: 24px;
+}
+.동요 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 70px;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: -5px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 215px;
+    font-size: 50px;
+}
+.회의 {
+    margin-top: 460px;
+    margin-left: 5cqw;
+    padding-top: 30px;
+    padding-right: 2.5cqw;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: -5px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 120px;
+    font-size: 40px;
+    color: #3f3f3f;
+}
+.결별 {
+    margin-top: 280px;
+    margin-left: 5cqw;
+    padding-top: 10px;
+    padding-left: 36.25cqw;
+    letter-spacing: 12px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 170px;
+    font-size: 50px;
+    color: #ffffff;
+    -webkit-text-stroke: 0.6px black;
+    writing-mode: vertical-lr;
+}
+.원경 {
+    margin-top: 590px;
+    margin-left: 46.25cqw;
+    padding-top: 90px;
+    padding-left: 12.5cqw;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 25px;
+    border: 1px solid #000000 ;
+    width: 38.75cqw;
+    height: 160px;
+    font-size: 24px;
+    background:linear-gradient(170deg, #ffffff, #a5a5a5, #838383);
+}
+
+.기대 {
+    margin-top: 130px;
+    margin-left: 55cqw;
+    padding-top: 35px;
+    padding-left: 15cqw;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 37.5cqw;
+    height: 100px;
+    color: #000000;
+    font-size: 24px;
+    background-color: #ffffff;
+    transform: rotate(340deg) skew(40deg);
+    z-index: 10;
+}
+.어느날 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 240px;
+    padding-left: 32.5cqw;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 300px;
+    color: #ffffff;
+    font-size: 14px;
+    background-color: #000000;
+}
+.오늘 {
+    margin-top: 365px;
+    margin-left: 5cqw;
+    padding-top: 60px;
+    padding-left: 15cqw;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 120px;
+    color: #ffffff;
+    font-size: 24px;
+    background-color: #000000;
+}
+.자유 {
+    margin-top: 70px;
+    margin-left: 17.5cqw;
+    padding-top: 60px;
+    padding-right: 10cqw;
+    text-align: center;
+    letter-spacing: 16px;
+    border: 1px solid #000000 ;
+    width: 25cqw;
+    height: 200px;
+    color: #000000;
+    font-size: 24px;
+    background-color: #ffffff;
+    writing-mode: vertical-rl;
+    transform: rotate(355deg) skew(335deg);
+    z-index: 10;
+}
+.변전 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 220px;
+    padding-right: 10cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    color: #ffffff;
+    width: 80cqw;
+    height: 370px;
+    font-size: 20px;
+    background:linear-gradient(to top, #a5a5a5, #000000, #000000, #000000);
+    writing-mode: vertical-rl;
+}
+.케언곰 {
+    margin-top: 720px;
+    margin-left: 20cqw;
+    color: #ffffff;
+    z-index: 10;
+}
+.불변 {
+    margin-top: 440px;
+    margin-left: 5cqw;
+    padding-top: 170px;
+    padding-right: 10cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    color: #ffffff;
+    width: 80cqw;
+    height: 310px;
+    font-size: 20px;
+    background:linear-gradient(to top, #a5a5a5, #000000, #000000);
+    writing-mode: vertical-rl;
+}
+.미명 {
+    margin-top: 540px;
+    margin-left: 5cqw;
+    padding-top: 75px;
+    padding-left: 50cqw;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 210px;
+    font-size: 24px;
+    background:linear-gradient(to top, #dddddd, #3f3f3f);
+}
+
+.실패 {
+    margin-left: 75cqw;
+    margin-top: 420px;
+    letter-spacing: -2px;
+    font-size: 18px;
+    z-index: 10;
+}
+.구세주 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 100px;
+    padding-left: 20cqw;
+    letter-spacing: -2px;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 400px;
+    color: #a5a5a5;
+    font-size: 14px;
+    background:linear-gradient(to top left, #ffffff 60%, #dddddd);
+}
+.선택 {
+    margin-top: 470px;
+    margin-left: 59.5cqw;
+    padding-top: 120px;
+    padding-right: 5cqw;
+    border: 1px solid #000000 ;
+    width: 25.5cqw;
+    height: 280px;
+    font-size: 24px;
+    background:linear-gradient(to top, #a5a5a5, #dddddd, #ffffff);
+    writing-mode: vertical-rl;
+}
+.제전 {
+    margin-top: 340px;
+    margin-left: 7.5cqw;
+    transform: rotate(335deg);
+    color: #a5a5a5;
+    font-size: 55px;
+}
+.소원 {
+    margin-top: 470px;
+    margin-left: 32.25cqw;
+    padding-top: 140px;
+    padding-right: 2.5cqw;
+    border: 1px solid #000000 ;
+    width: 25.5cqw;
+    height: 280px;
+    font-size: 18px;
+    color: #a5a5a5;
+    background:linear-gradient(3deg, #ffffff 30%, #3f3f3f 30%);
+    writing-mode: vertical-rl;
+}
+.아도미라 {
+    margin-top: 470px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    padding-right: 2.5cqw;
+    border: 1px solid #000000 ;
+    text-align: center;
+    width: 25.5cqw;
+    height: 280px;
+    font-size: 18px;
+    color: #a5a5a5;
+    background:linear-gradient(3deg, #ffffff 30%, #3f3f3f 30%);
+    writing-mode: vertical-rl;
+}
+.인증 {
+    margin-top: 520px;
+    margin-left: 33.75cqw;
+    color: #ffffff;
+    writing-mode: vertical-rl;
+}
+.경과 {
+    margin-top: 520px;
+    margin-left: 5cqw;
+    padding-top: 40px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    color: #a5a5a5;
+    width: 80cqw;
+    height: 110px;
+    font-size: 36px;
+    color: #ffffff;
+    background-color: #cbcbcb;
+}
+.이이영년 {
+    margin-top: 640px;
+    margin-left: 5cqw;
+    padding-top: 40px;
+    padding-left: 12.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    color: #a5a5a5;
+    width: 80cqw;
+    height: 110px;
+    font-size: 36px;
+    color: #ffffff;
+    background-color: #cbcbcb;
+}
+
+.세종족 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 200px;
+    padding-right: 7.5cqw;
+    display: flex;
+    justify-content: center;
+    letter-spacing: -35px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 380px;
+    font-size: 9vw;
+    color: #ffffff;
+    -webkit-text-stroke: 0.6px black;
+    background:linear-gradient(to top, #ffffff 30%, #cbcbcb);   
+}
+.선물 {
+    margin-top: 490px;
+    margin-left: 5cqw;
+    padding-top: 45px;
+    padding-left: 13.75cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 260px;
+    font-size: 13px;
+    background:linear-gradient(60deg, #ffffff 25%, #000000 85%);   
+}
+.귀추 {
+    margin-top: 600px;
+    margin-left: 5cqw;
+    padding-top: 50px;
+    padding-right: 36.25cqw;
+    letter-spacing: 15px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    font-size: 26px;
+    width: 80cqw;
+    height: 150px;
+    color: #838383;
+    writing-mode: vertical-rl;
+}
+.반추 {
+    margin-top: 445px;
+    margin-left: 5cqw;
+    padding-top: 100px;
+    padding-left: 30cqw;
+    letter-spacing: 75px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    font-size: 32px;
+    color: #a5a5a5;
+    width: 80cqw;
+    height: 150px;
+}
+.전야 {
+    margin-top: 120px;
+    margin-left: 15cqw;
+    font-size: 30px;
+    transform: rotate(350deg) skew(335deg);
+}
+.생일 {
+    margin-top: 55px;
+    margin-left: 45.5cqw;
+    padding-top: 210px;
+    padding-right: 7.5cqw;
+    letter-spacing: 50px;
+    line-height: 0.9;
+    border: 1px solid #000000 ;
+    width: 39.5cqw;
+    height: 420px;
+    font-size: 28px;
+    background-color: #dddddd;
+    writing-mode: vertical-rl;
+}
+.개전 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 210px;
+    padding-right: 20cqw;
+    letter-spacing: 20px;
+    line-height: 0.9;
+    border: 1px solid #000000 ;
+    width: 39.5cqw;
+    height: 420px;
+    font-size: 36px;
+    color: #a5a5a5;
+    writing-mode: vertical-rl;}
+.정적 {
+    margin-top: 200px;
+    margin-left: 43.75cqw;
+    font-size: 12px;
+    writing-mode: vertical-rl;
+}
+.자연실험미래 {
+    margin-top: 530px;
+    margin-left: 8cqw;
+    letter-spacing: 50px;
+    color: #cbcbcb;
+}
+
+.염라 {
+    margin-top: 55px;
+    margin-left: 45.5cqw;
+    padding-top: 50px;
+    padding-right: 15cqw;
+    letter-spacing: 16px;
+    line-height: 0.9;
+    border: 1px solid #000000 ;
+    width: 39.5cqw;
+    height: 210px;
+    font-size: 28px;
+    color: #a5a5a5;
+    writing-mode: vertical-rl;
+}
+.파쇄 {
+    margin-top: 405px;
+    margin-left: 5cqw;
+    padding-top: 80px;
+    padding-right: 26.25cqw;
+    letter-spacing: -35px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 340px;
+    font-size: 150px;
+    color: #a5a5a5;
+    writing-mode: vertical-rl;
+}
+.제이드 {
+    letter-spacing: -25px;
+    font-size: 8vw;
+    display: flex;
+    justify-content: center;
+    margin-top: 405px;
+    margin-left: 17.5cqw;
+}
+.밤 {
+    margin-top: 275px;
+    margin-left: 5cqw;
+    padding-top: 40px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 240px;
+    font-size: 120px;
+    color: #ffffff;
+    background-color: #cbcbcb;
+}
+.약속 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 80px;
+    padding-right: 26.25cqw;
+    letter-spacing: -35px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 340px;
+    font-size: 150px;
+    color: #ffffff;
+    background-color: #000000;
+    writing-mode: vertical-rl;
+}
+.금강 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 20px;
+    padding-right: 22.5cqw;
+    letter-spacing: 16px;
+    line-height: 0.9;
+    border: 1px solid #000000 ;
+    width: 39.5cqw;
+    height: 210px;
+    font-size: 28px;
+    color: #a5a5a5;
+    writing-mode: vertical-rl;
+}
+.종전 {
+    margin-top: 525px;
+    margin-left: 57.5cqw;
+    padding-top: 70px;
+    padding-right: 12.5cqw;
+    letter-spacing: 16px;
+    line-height: 0.9;
+    border: 1px solid #000000 ;
+    width: 27.5cqw;
+    height: 220px;
+    color: #a5a5a5;
+    writing-mode: vertical-rl;
+}
+.일만년 {
+    margin-top: 380px;
+    margin-left: 15cqw;
+    padding-top: 40px;
+    letter-spacing: 10vw;
+    text-align: center;
+    justify-content: center;
+    font-size: 50px;
+    color: #ffffff;
+}
+.꿈 {
+    margin-top: 240px;
+    margin-left: 40cqw;
+}
+.기도 {
+    margin-top: 525px;
+    margin-left: 5cqw;
+    padding-top: 80px;
+    padding-left: 35cqw;
+    line-height: 0.9;
+    border: 1px solid #000000 ;
+    width: 51.25cqw;
+    height: 220px;
+    background:linear-gradient(to right, #ffffff 60%, #cbcbcb 60%);   
+}
+
+.시작 {
+    margin-top: 345px;
+    margin-left: 5cqw;
+    padding-top: 20px;
+    padding-left: 7.5cqw;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 190px;
+    font-size: 90px;
+    color: #a5a5a5;
+    background-color: #ffffff;
+}
+.조화 {
+    margin-top: 55px;
+    margin-left: 43.75cqw;
+    padding-top: 120px;
+    padding-left: 10cqw;
+    letter-spacing: -10px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 41.25cqw;
+    height: 280px;
+    font-size: 60px;
+    background:linear-gradient(to top, #ffffff 20%, #a5a5a5 80%);   
+}
+.잔여 {
+    margin-top: 55px;
+    margin-left: 5cqw;
+    padding-top: 120px;
+    padding-left: 10cqw;
+    letter-spacing: -10px;
+    text-align: center;
+    border: 1px solid #000000 ;
+    width: 37.5cqw;
+    height: 280px;
+    font-size: 60px;
+    background:linear-gradient(to top, #ffffff 20%, #a5a5a5 80%);   
+}
+.형 {
+    margin-top: 545px;
+    margin-left: 5cqw;
+    padding-top: 70px;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #000000 ;
+    width: 80cqw;
+    height: 200px;
+    font-size: 50px;
+    color: #ffffff;
+    -webkit-text-stroke: 0.6px black;
+    background-color: #ffffff;
+}
+.무구 {
+    margin-top: 90px;
+    margin-left: 27.5cqw;
+    color: #ffffff;
+    font-size: 45px;
+    letter-spacing: -12px;
+}
+.낙원 {
+    margin-top: 110px;
+    margin-left: 37.5cqw;
+    color: #ffffff;
+    font-size: 52px;
+    letter-spacing: -12px;
+}
+.태양 {
+    margin-top: 80px;
+    margin-left: 20cqw;
+    color: #ffffff;
+    font-size: 40px;
+    letter-spacing: -18px;
+}
+.다리 {
+    margin-top: 135px;
+    margin-left: 50cqw;
+    color: #ffffff;
+    font-size: 64px;
+    letter-spacing: -12px;
+}
+.마지막으로 {
+    margin-top: 170px;
+    margin-left: 65cqw;
+    color: #ffffff;
+    font-size: 70px;
+    letter-spacing: -12px;
+    line-height: 0.8;
+}
+.보석의나라 {
+    margin-top: 640px;
+    margin-left: 20cqw;
+    transform: rotate(330deg);
+    font-size: 12px;
+}
+
+@media screen and (max-width: 900px) {
+    
+    a {    
+        flex-direction: column-reverse !important;
+    }
+    
+
+    ul:nth-child(even) {
+        margin-left: 12vw;
+    }
+
+    ul {
+        width: 80vw;
+        padding-left: 7.5vw;
+    }
+    
+    .풍경 {
+        font-size: 12vw;
+        letter-spacing: -3cqw;
+        text-shadow:  0cqw 7vw #000000, 0cqw -8vw #000000, -17.5cqw 2vw #000000, 17.5cqw 2vw #000000; 
+    }    
+
+}
