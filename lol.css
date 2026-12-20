@@ -572,7 +572,7 @@ li {
     margin-top: 55px;
     margin-left: 5cqw;
     padding-top: 140px;
-    padding-left: 25cqw;
+    padding-left: 21cqw;
     letter-spacing: -10cqw;
     text-align: center;
     border: 1px solid #000000 ;
@@ -656,7 +656,7 @@ li {
 .옛이야기 {
     margin-top: 55px;
     margin-left: 46.25cqw;
-    padding-top: 230px;
+    padding-top: 220px;
     text-align: center;
     justify-content: center;
     line-height: 0.9;
@@ -1159,7 +1159,8 @@ li {
 .자연실험미래 {
     margin-top: 530px;
     margin-left: 8cqw;
-    letter-spacing: 50px;
+    letter-spacing: 7cqw;
+    padding-left: 1cqw;
     color: #cbcbcb;
 }
 
@@ -1258,7 +1259,7 @@ li {
     margin-top: 380px;
     margin-left: 15cqw;
     padding-top: 40px;
-    letter-spacing: 10vw;
+    letter-spacing: 3vw;
     text-align: center;
     justify-content: center;
     font-size: 50px;
@@ -1397,5 +1398,9 @@ li {
         letter-spacing: -3cqw;
         text-shadow:  0cqw 7vw #000000, 0cqw -8vw #000000, -17.5cqw 2vw #000000, 17.5cqw 2vw #000000; 
     }    
+    .세종족 {
+        letter-spacing: -25px;
+        font-size: 20cqw;
+    }
 
 }
